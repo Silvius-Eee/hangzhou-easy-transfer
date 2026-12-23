@@ -1,23 +1,84 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><title>轻松换乘 · 杭州地铁</title>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="theme-color" media="(prefers-color-scheme:light)" content="#f2f2f7"><meta name="theme-color" media="(prefers-color-scheme:dark)" content="#000000"><title>轻松换乘 · 杭州地铁</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f6f7f3;color:#163d35;font:15px/1.6 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}button,input{font:inherit;color:inherit;border:0;background:none;cursor:pointer}button:hover{filter:brightness(.93)}input{cursor:text;width:100%;min-width:0;font-weight:600;font-size:18px;padding:9px 0;outline-color:#008663}button{padding:0}main{max-width:700px;margin:auto;padding:20px 18px 50px}header,.row,nav,.end,label{display:flex;align-items:center;gap:10px}header,.row,.end{justify-content:space-between}header{font-weight:650}header button,.pill{border:1px solid #d6e3da;border-radius:30px;background:white;font-size:13px;padding:6px 13px}header b{background:#007c60;border-radius:11px;padding:6px;display:flex}header div{display:flex;align-items:center;gap:8px}svg{display:block}#hero{position:relative;margin:22px 0 0;overflow:hidden;border-radius:24px 24px 0 0;background:linear-gradient(#dfefe9,#f9f3db);height:175px}#hero svg{width:100%;height:100%;position:absolute;bottom:0;right:0}h1{position:relative;font-size:clamp(22px,4.5vw,31px);letter-spacing:-.7px;margin:0;padding:23px 0 0 24px;line-height:1.29}section{background:white;border-radius:22px;padding:21px;margin:14px 0;box-shadow:0 4px 20px #244b3a08;border:1px solid #e5ebe5}#search{margin-top:-10px;position:relative;padding:17px 22px 21px}.dot{width:12px;height:12px;border:3px solid #079373;border-radius:50%;flex:none}.orange{border-color:#ec8b49}label{gap:14px;color:#668078;font-size:13px;white-space:nowrap}input{color:#173e36}label+label{border-top:1px solid #e7eee9}#fields{position:relative;padding-right:55px}#swap{position:absolute;right:0;top:25%;border-radius:50%;padding:12px;background:#e8f5ee;color:#007653}nav{gap:2px;background:#f1f4f0;border-radius:12px;padding:4px;margin:14px 0}nav button{flex:1;border-radius:9px;color:#64766f;font-size:14px;padding:7px}nav .on{background:white;color:#007856;font-weight:bold;box-shadow:0 2px 6px #00362612}#go{width:100%;border-radius:14px;color:white;background:#007c60;font-weight:600;padding:12px;font-size:17px}#msg{color:#ab4825}h2{font-size:18px;margin:24px 0 12px}small,footer,.muted{color:#647970;font-size:13px}footer{text-align:center;margin:24px auto}summary{cursor:pointer}details p{font-size:14px;color:#536c61}.chip{display:inline-block;color:#fff;font-size:13px;font-weight:600;border-radius:7px;padding:2px 9px;margin-right:6px;white-space:nowrap}.tag{font-size:13px;background:#def4e9;color:#006c4f;padding:4px 9px;border-radius:8px;display:inline-block;font-weight:600}.time{font-size:29px;font-weight:700;letter-spacing:-1px}.tip{padding:12px;background:#eef8f2;border-radius:12px;margin:14px 0;color:#14614e;font-size:14px}.leg{margin-left:6px;padding:0 0 24px 20px;border-left:4px solid var(--c);position:relative}.leg:before,.finish:before{content:'';position:absolute;top:0;left:-9px;width:10px;height:10px;border-radius:50%;background:white;border:2px solid var(--c)}.leg b,.finish b{display:block;position:relative;top:-6px;font-size:17px}.finish{position:relative;padding-left:24px;margin-left:6px;--c:#f19851}.finish:before{left:-5px}.leg summary{font-size:13px;color:#597268;margin-top:7px}.leg .tag{margin:0 0 9px}.leg small{display:block;margin:1px 0 10px}.leg p{line-height:2;margin:5px 0}.line{padding:12px 0;border-bottom:1px solid #edf1ed}dialog{border:0;border-radius:20px;width:min(94%,720px);color:inherit;padding:0;max-height:89dvh}dialog::backdrop{background:#09271f66}dialog header{padding:14px 18px;background:white;position:sticky;top:0;z-index:2}#inside{padding:0 18px 20px}.list button{padding:10px;text-align:left;width:100%;border-bottom:1px solid #edf2ed}.list span{float:right}.list{max-height:48vh;overflow:auto}#finder{border-bottom:1px solid #c8d9d1}.options{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.options button{padding:5px 10px;border-radius:10px;background:#f0f6f2;font-size:14px}#map{overflow:auto;height:52vh;border-radius:12px;background:#f7faf8}#map svg{max-width:none}#map text{cursor:pointer;paint-order:stroke;stroke:white;stroke-width:4px;stroke-linejoin:round;fill:#173834}#examples button{display:flex;align-items:center;justify-content:space-between;width:100%;padding:12px 0}#examples button+button{border-top:1px solid #edf1ed}#examples{padding:5px 19px}#examples span{color:#007c60;font-size:13px}#examples button{text-align:left}a{color:#00765b}@media(max-width:500px){main{padding:15px 13px 35px}#hero{height:148px;margin-top:17px}h1{padding:18px 0 0 18px}section,#search{padding:16px}header{font-size:14px}.row{gap:5px}.chip{font-size:12px}#examples{font-size:14px}}
+:root{color-scheme:light dark;--bg:#f2f2f7;--card:#fff;--ink:#1c1c1e;--sub:#66666b;--sep:#3c3c4326;--fill:#7676801f;--gap:#c7c7cc;--tint:#0066d6;--press:#0000000d;--bar:#f2f2f7cc}
+@media(prefers-color-scheme:dark){:root{--bg:#000;--card:#1c1c1e;--ink:#f5f5f7;--sub:#a1a1a8;--sep:#54545899;--fill:#7676803d;--gap:#48484a;--tint:#4da3ff;--press:#ffffff14;--bar:#000000b3}}
+*,:before,:after{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
+button,input,textarea{font:inherit;color:inherit;border:0;background:none;margin:0}button{padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent;text-align:inherit}
+:focus-visible{outline:3px solid var(--tint);outline-offset:2px}h1,h2,p,ol{margin:0;padding:0}svg{display:block;flex:none}
+main{max-width:560px;margin:auto;padding:max(18px,env(safe-area-inset-top)) 16px calc(40px + env(safe-area-inset-bottom))}
+header{display:flex;align-items:flex-end;justify-content:space-between;padding:10px 4px 16px}
+h1{font-size:34px;line-height:1.15;font-weight:700;letter-spacing:.2px}h1+p{color:var(--sub);font-size:15px;margin-top:3px}
+h2{font-size:22px;line-height:1.25;font-weight:700;margin:30px 4px 10px}
+.head{display:flex;justify-content:space-between;align-items:baseline}.head button,.tint{color:var(--tint);padding:8px 4px}
+#network{background:var(--fill);color:var(--tint);border-radius:99px;font-size:15px;font-weight:600;padding:8px 16px;min-height:36px}
+.group{background:var(--card);border-radius:16px;overflow:hidden}
+#search{position:relative;padding:0 68px 0 0}
+#search .field{display:grid;grid-template-columns:28px 1fr;align-items:center;width:100%;min-height:58px;padding:8px 0 8px 16px;position:relative}
+.field:before{content:'';width:15px;height:15px;border-radius:50%;border:4px solid var(--tint)}#dest:before{background:var(--ink);border-color:var(--ink);border-radius:3.5px}
+.field b{font-size:20px;font-weight:600;overflow-wrap:anywhere;line-height:1.25}.field.empty b{color:var(--sub);font-weight:400}
+#dest{border-top:0}#dest:after{content:'';position:absolute;top:0;left:44px;right:0;height:1px;background:var(--sep)}
+#swap{position:absolute;right:14px;top:50%;translate:0 -50%;width:44px;height:44px;border-radius:50%;background:var(--fill);color:var(--tint);display:grid;place-items:center}
+#msg{color:#d70015;font-size:15px;padding:0 4px}#msg:not(:empty){padding-top:12px}@media(prefers-color-scheme:dark){#msg{color:#ff6961}}
+.rows button,dialog .group button{display:flex;align-items:center;gap:10px;width:100%;min-height:50px;padding:11px 16px;position:relative}
+.rows button+button:before,dialog .group button+button:before{content:'';position:absolute;top:0;left:16px;right:0;height:1px;background:var(--sep)}
+.rows b,dialog .group b{font-weight:400}.rows i{font-style:normal;color:var(--sub)}
+button:active{opacity:.6}.rows button:active,dialog .group button:active{opacity:1;background:var(--press)}
+@media(hover:hover){.rows button:hover,dialog .group button:hover{background:var(--press)}}
+.foot,details.about{color:var(--sub);font-size:13px;line-height:1.55}.foot{padding:0 4px;margin:10px 0}
+.lead{color:var(--sub);font-size:15px;padding:0 4px 12px}
+#results{margin-top:16px}
+.time{font-size:17px;font-weight:600;white-space:nowrap}.time b{font-size:30px;line-height:1.1;font-weight:700;letter-spacing:-.5px;font-variant-numeric:tabular-nums}
+.why{color:var(--sub);font-size:15px;line-height:1.35}
+#options{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+#options .time{font-size:15px}#options .long b{font-size:24px;letter-spacing:-.8px}#options button{display:flex;flex-direction:column;gap:6px;background:var(--card);border-radius:16px;padding:13px 14px;box-shadow:inset 0 0 0 0 var(--tint);transition:box-shadow .2s}
+#options button[aria-pressed=true]{box-shadow:inset 0 0 0 2.5px var(--tint)}
+.name{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:15px;font-weight:600}.name em{font-style:normal;font-size:12px;color:var(--tint);white-space:nowrap}
+.bar{display:flex;gap:2px;width:100%;height:6px;margin:2px 0}.bar i{background:var(--gap);border-radius:3px;min-width:2px}
+.summary{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 12px;padding:14px 16px}
+.chip,.num{background:var(--c);color:var(--t);font-weight:600;white-space:nowrap;font-style:normal}
+.chip{display:inline-block;font-size:14px;line-height:1.3;border-radius:7px;padding:3px 8px}
+.trip{list-style:none;padding:18px 16px 16px;margin-top:10px}.trip li{position:relative;padding-left:32px}
+.stop>b{display:block;font-size:20px;line-height:26px;font-weight:600}.stop:before{content:'';position:absolute;z-index:1;left:3px;top:5px;width:16px;height:16px;border-radius:50%;background:var(--card);border:4px solid var(--ink)}
+.stop:not(.first):not(.last){padding-bottom:14px}.stop:not(.first):not(.last):after{content:'';position:absolute;left:10px;top:24px;bottom:-4px;border-left:2.5px dotted var(--gap)}
+.last:before{background:var(--ink);border-radius:5px}.stop small{color:var(--sub);font-size:15px}
+.ride{padding-top:8px;padding-bottom:20px}.ride:before{content:'';position:absolute;left:7px;top:-4px;bottom:-6px;width:8px;border-radius:4px;background:var(--c)}
+.ride>div{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
+.first+.ride:before{top:-8px}
+details summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:6px;min-height:32px;color:var(--sub);font-size:15px}summary::-webkit-details-marker{display:none}
+summary:after{content:'';width:6px;height:6px;border:solid currentColor;border-width:0 2px 2px 0;rotate:45deg;translate:0 -2px;transition:rotate .2s}[open]>summary:after{rotate:225deg;translate:0 2px}
+.ride p{font-size:15px;color:var(--sub);line-height:1.7}
+.platform{margin-top:10px;border-radius:12px;overflow:hidden;background:var(--fill)}
+.track{background:var(--c);color:var(--t);display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 10px;padding:8px 12px;font-size:15px}.track b{font-weight:600}
+.walk{display:flex;align-items:center;gap:12px;padding:13px 14px;font-size:14px;line-height:1.4}.walk span{color:var(--sub)}.walk b{display:block;color:var(--ink);font-size:17px;font-weight:600}
+.change{margin-top:4px;color:var(--sub);font-size:15px}.change b{display:block;color:var(--ink);font-weight:600}.hint{font-size:15px;margin-top:8px}
+.note{padding:16px}.actions{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:10px;margin-top:12px}
+.actions button{background:var(--card);color:var(--tint);border-radius:14px;min-height:50px;font-weight:600;text-align:center;padding:8px}
+.about{margin-top:32px;padding:0 4px}.about p{margin:8px 0}a{color:var(--tint)}
+dialog{border:0;padding:0;color:inherit;background:var(--bg);width:min(100%,560px);max-width:none;max-height:92dvh;border-radius:20px;overflow:hidden}
+dialog[open]{display:flex;flex-direction:column}dialog.tall{height:min(92dvh,760px)}dialog::backdrop{background:#0006}
+dialog header{flex:none;align-items:center;padding:14px 16px 10px 20px}#title{font-size:20px;font-weight:700}
+#close{width:44px;height:44px;margin:-7px;display:grid;place-items:center;color:var(--sub)}#close svg{background:var(--fill);border-radius:50%;padding:9px;width:30px;height:30px}
+#inside{overflow:auto;padding:0 16px calc(20px + env(safe-area-inset-bottom));flex:1;min-height:0;overscroll-behavior:contain}
+.search{position:sticky;top:0;z-index:2;background:var(--bg);display:flex;align-items:center;color:var(--sub);padding-bottom:12px}.search svg{position:absolute;left:11px}
+#finder{width:100%;height:42px;border-radius:12px;background:var(--fill);color:var(--ink);padding:0 12px 0 36px}#finder::placeholder{color:var(--sub);opacity:1}#finder:focus{outline:0}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}.pills button{background:var(--card);border-radius:99px;min-height:38px;padding:6px 15px;font-size:15px}.pills small{color:var(--sub);font-size:13px;margin-right:6px}.pills .link{color:var(--tint)}
+#lines{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-bottom:16px}#lines button{height:38px;border-radius:10px;text-align:center;font-size:16px}#lines:has([aria-pressed=true]) [aria-pressed=false]{opacity:.35}
+dialog .group button{justify-content:space-between}dialog .group button span{display:flex;gap:5px;flex:none}i.num{min-width:26px;padding:0 5px;height:24px;line-height:24px;border-radius:7px;text-align:center;font-size:14px}
+dialog .group p{padding:16px;color:var(--sub);font-size:15px}
+#map{overflow:auto;height:50vh;border-radius:16px;background:var(--card);margin-bottom:12px}#map svg{max-width:none}#map g{cursor:pointer}#map text{paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round;fill:var(--ink)}#map circle{fill:var(--card);stroke:var(--ink);stroke-width:2.5}#map .same{fill:var(--ink)}
+#copy{width:100%;padding:14px;border-radius:14px;background:var(--card);resize:none}
+@media(max-width:600px){dialog{margin:auto 0 0;width:100%;border-radius:20px 20px 0 0}dialog.tall{height:92dvh}}
+@media(prefers-reduced-motion:no-preference){dialog[open]{animation:up .32s cubic-bezier(.2,.8,.2,1)}dialog[open]::backdrop{animation:fade .25s}@keyframes up{from{transform:translateY(40px);opacity:0}}@keyframes fade{from{opacity:0}}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(max-width:350px){#options button{padding:12px 10px}#options .time{font-size:13px}.time b{font-size:27px}#options .long b{font-size:21px}}
 </style>
-<main><header><div><b><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><rect x="4" y="2" width="16" height="16" rx="5"/><path d="M4 11h16M8 15h2m4 0h2M8 18l-3 4m11-4 3 4M10 6h4"/></svg></b>轻松换乘 · 杭州地铁</div><button id="network">线网图 ↗</button></header>
-<div id="hero"><svg viewBox="0 0 660 180" preserveAspectRatio="xMaxYMax slice">
-<circle cx="572" cy="49" r="26" fill="#ffbc79"/><path fill="#b0d9ca" d="M0 106Q102 60 206 115T410 86Q445 67 485 85T586 72T680 53V180H0"/>
-<path fill="#79b7a5" d="M0 109Q110 145 203 110T365 112Q423 68 490 105T600 94L680 68V180H0"/>
-<path fill="#438f7a" d="M417 130Q512 95 572 102T690 77V130M519 104V58H539V104M529 26L533 49H525Z"/>
-<g fill="#166450"><path id="roof" d="M508 59Q529 54 529 45Q531 54 550 59L539 62H519Z"/><use href="#roof" y="11"/><use href="#roof" y="22"/><use href="#roof" y="33"/></g>
-<path fill="#b0dbcf" d="M0 112H660V180H0"/><path stroke="#e9f4dc" stroke-width="2" d="M490 120h99m-84 7h30m40 2h50m-164 9h54m76 2h19"/>
-<g transform="translate(0 9)"><path stroke="#2c695a" stroke-width="10" d="M0 140H660M299 140v40m122-40v40m122-40v40"/><path stroke="#fdf6df" stroke-width="3" d="M0 134H660"/>
-<path fill="#fffdf5" d="M105 98H377Q398 98 419 118Q434 132 418 132H105Z"/><path fill="#195954" d="M380 103H393L413 117H391Z"/><path stroke="#158968" stroke-width="5" d="M105 124H421"/><path stroke="#306966" stroke-width="12" stroke-dasharray="18 6" d="M114 111H374"/><path stroke="#196455" stroke-width="3" d="M231 98v34m96-34v34"/></g>
-<path fill="#226e59" d="M0 180V128Q100 93 220 168L300 180M550 180Q623 111 660 122V180"/></svg>
-<h1>少走几步，<br>换乘更轻松</h1></div>
-<section id="search"><div id="fields"><label><i class="dot"></i>起点<input readonly placeholder="选择出发站" id="from"></label><label><i class="dot orange"></i>终点<input readonly placeholder="选择目的站" id="dest"></label><button id="swap" aria-label="互换起终点"><svg width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"><path d="M7 20V4L2 9M17 4V20L22 15"/></svg></button></div>
-<nav><button>赶时间</button><button class="on">综合推荐</button><button>少走路</button></nav><div id="msg" role="alert"></div><button id="go">查询路线</button></section>
+<main><header><div><h1>轻松换乘</h1><p>杭州地铁</p></div><button id="network">线网图</button></header>
+<div id="search" class="group"><button id="from" class="field empty" data-hint="从哪站出发" aria-label="起点"><b>从哪站出发</b></button><button id="dest" class="field empty" data-hint="去哪一站" aria-label="终点"><b>去哪一站</b></button><button id="swap" aria-label="互换起点和终点"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 17V3M2.5 6.5L6 3l3.5 3.5M14 3v14M10.5 13.5L14 17l3.5-3.5"/></svg></button></div>
+<div id="msg" role="alert"></div>
 <div id="results" aria-live="polite"></div>
-<div id="demo"><h2>试试同台换乘</h2><section id="examples"></section></div>
-<details id="info"><summary>怎么算的？查看估时与数据说明</summary><p>覆盖杭州地铁 1–10、16、19 号线及 3、6 号线支线。按站序和行车方向搜索，11 个站的指定线路与方向匹配时才标同台。东站与东广场之间单独计出站换乘。未收录跨城线路、未确认开通的新站。</p><p>根据线路和区间估算乘车时间，每次候车按 2.5 或 4 分钟估算，同台步行 0.5 分钟，普通换乘 3.5–5 分钟，出站换乘按 12 分钟。不含进出站，未接入实时班次、拥挤度及首末班限制。</p><p>赶时间选估时最短。综合推荐最多多用 15% 且不超过 5 分钟，少走路放宽至 30% 且不超过 12 分钟。为衡量便利性，同台、站内、出站换乘分别增加 0.5、4、12 分钟等效负担，少走路模式将负担乘三。负担只用于排序。步行便利按换乘类型推算，非无障碍导航。</p><p>参考 <a href="https://hz.bendibao.com/ditie/" target="_blank">杭州本地宝线路信息</a> 与各车站公开站台资料。运营调整请以现场为准。</p></details>
-<footer>独立制作 · 仅供出行参考<br>路线仅在本机计算</footer></main>
-<dialog id="modal"><header><strong id="title"></strong><button id="close">关闭</button></header><div id="inside"></div></dialog>
-<script src="route.js"></script><script src="ui.js"></script></html>
+<div id="home"><div id="history" hidden><div class="head"><h2>最近查过</h2><button id="forget">清空</button></div><div id="recent" class="group rows"></div></div>
+<div id="demo"><h2>试试同台换乘</h2><p class="lead">下车走到站台对面就能换线，不用上下楼。</p><div id="examples" class="group rows"></div></div></div>
+<details class="about"><summary>时间和路线怎么算的</summary><p>覆盖杭州地铁 1–10、16、19 号线及 3、6 号线支线，未收录跨城线路和未确认开通的新站。11 个同台换乘站只在线路和方向都对得上时才标同台。</p><p>乘车时间按杭州地铁官网工作日首末班时刻表逐段推算，高峰和平峰会有出入。每次候车按 2.5 或 4 分钟，同台步行 0.5 分钟，换支线 3 分钟，火车东站与东广场之间出站换乘 12 分钟。站内换乘按各站结构估：站台直接相连 2.5 分钟，要上下站厅或走通道 5–6 分钟，没查到结构的 3.5 分钟。不含进出站，未接入实时班次、拥挤度和首末班限制。时间范围反映的是候车和换乘快慢，不是保证到达的时间。</p><p>“最快”是估时最短的路线。另一条是换乘更省力的走法：最多多花 30% 且不超过 12 分钟，并且要少换乘、不出站或改成同台，才会列出来。两条差不到 1 分钟时，只留省力的那条；相差不超过 5 分钟且在换乘误差以内时，写“时间差不多”，并推荐省力的。省力程度按换乘类型推算，不是无障碍导航。</p><p>最近路线、家和公司只存在这台设备的浏览器里。分享链接里只有起点、终点和选中的路线。</p><p>参考 <a href="https://www.hzmetro.com/" target="_blank" rel="noopener">杭州地铁官网</a>、<a href="https://hz.bendibao.com/ditie/" target="_blank" rel="noopener">杭州本地宝线路信息</a>、维基百科各车站条目，2026 年 12 月 23 日核对。独立制作，运营调整以现场为准。</p></details></main>
+<dialog id="modal" aria-labelledby="title"><header><strong id="title"></strong><button id="close" aria-label="关闭"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M1.5 1.5l9 9M10.5 1.5l-9 9"/></svg></button></header><div id="inside"></div></dialog>
+<script src="route.js"></script><script src="pinyin.js"></script><script src="ui.js"></script></html>
